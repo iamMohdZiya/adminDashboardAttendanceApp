@@ -73,6 +73,15 @@ const Login = () => {
             </div>
           )}
 
+          {/* Demo Credentials Alert */}
+          <div className="mb-6 bg-blue-50 border border-blue-200 rounded-lg p-4">
+            <p className="text-xs font-semibold text-blue-900 mb-2">Demo Credentials:</p>
+            <div className="space-y-1 text-xs text-blue-800">
+              <p><span className="font-semibold">Email:</span> admin@gmail.com</p>
+              <p><span className="font-semibold">Password:</span> admin@gmail.com</p>
+            </div>
+          </div>
+
           <form onSubmit={handleLogin} className="space-y-6">
             
             {/* Email Field */}
